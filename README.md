@@ -3,7 +3,6 @@
 ## 👨‍💻 Author
 
 **Muhammad Ashhad Usmani**
-Enrollment No: 02-239232-008
 
 ---
 
